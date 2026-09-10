@@ -66,5 +66,17 @@
         "title": "MBRL World Models Planning",
         "desc": "Production-grade Model-Based Reinforcement Learning system with learned world models (VAE + RSSM) and planning (MCTS, CEM) for sample-efficient decision making in continuous control environments.",
         "github": "https://github.com/Anktw/mbrl-world-models-planning"
+    },
+    {
+        "id": 29,
+        "title": "Vision-Guard",
+        "desc": "A realtime object detection system optimized for CCTV footage. Identify and track people, vehicles and other relavant objects.",
+        "github": "https://github.com/anktw/vision-guard"
+    },
+    {
+        "id": 31,
+        "title": "Track-Site",
+        "desc": "Detects, tracks and counts people crossing a virtual line in a video.",
+        "github": "https://github.com/anktw/track-site"
     }
 ]
